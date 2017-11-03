@@ -1,4 +1,5 @@
-= Libermate Q&A - Matlab to Python Numpy converter Questions and Answers - 
+= Libermate Q&A - Matlab to Python Numpy converter Questions and Answers = 
+''See [[Libermate User questions]] for a forum-like place for general questions''
 
 '''Instructions:''' <!-- please leave the instructions intact -->
 
